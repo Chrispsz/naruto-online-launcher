@@ -32,7 +32,7 @@
     "build": "electron-builder --linux AppImage --win portable --publish never",
     "build:linux": "electron-builder --linux AppImage --publish never",
     "build:win": "electron-builder --win portable --publish never",
-    "lint": "ESLINT_USE_FLAT_CONFIG=false eslint src/",
+    "lint": "eslint src/",
     "lint:fix": "ESLINT_USE_FLAT_CONFIG=false eslint src/ --fix",
     "format": "prettier --write src/"
   },
