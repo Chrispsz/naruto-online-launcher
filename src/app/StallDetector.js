@@ -44,7 +44,7 @@ var _sessionFilters = new WeakMap();
 var DEFAULTS = {
   maxRetries: 3, // max auto-reloads in retry window
   retryWindowMs: 600000, // 10 min — window for counting retries
-  stallThresholdMs: 45000, // 45s without activity = loader stuck
+  stallThresholdMs: 180000, // 45s without activity = loader stuck
   swfErrorThreshold: 2, // 2 SWFs failing in 60s = burst = reload
   swfErrorWindowMs: 60000, // 60s — window for counting SWF errors
   pollIntervalMs: 10000, // check every 10s
