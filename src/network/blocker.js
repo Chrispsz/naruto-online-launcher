@@ -66,7 +66,6 @@ const BLOCKED_DOMAINS = new Set([
 // Blocking the PATH (not the domain) preserves the game and cuts the leak.
 const BLOCKED_PATH_PATTERNS = [
   /\/oss_report\.fcgi\b/i, // Tencent iMSDK telemetry (server_id, role_id, uin)
-  /\/crossdomain\.xml$/i // Flash security policy — always fails (404/timeout), only generates noise
 ];
 
 /**
